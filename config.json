@@ -1,0 +1,17 @@
+{
+  "student": "Титаренко Дмитрий",
+  "age": 18,
+  "modules": [
+    "github",
+    "html",
+    "git bash",
+    "git",
+    "ssh"
+  ],
+  "deploy": {
+    "group": "ИТ11-26-11",
+    "path": "it11_26_11/titarenko",
+    "host": "45.147.178.218"
+  },
+  "generatedAt": "2026-12-02T12:31:21.367Z"
+}
